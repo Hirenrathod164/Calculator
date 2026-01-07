@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+}
+.calculator{
+    margin: 50px auto;
+    border: 2px solid gray;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px gray;
+    width: fit-content;
+    padding: 10px 20px 10px;
+    text-align: center;
+    background-color:whitesmoke;
+}
+
+.title {
+    font-size: 22px;
+    letter-spacing: 5px;
+    margin: 0 0 20px;
+    padding: 3px;
+  color: orange;
+  text-shadow: 1px 1px 2px gray;
+  box-shadow: 
+  1px 2px orange,
+  1px 3px gray;
+}
+
+
+
+
+.display{
+    margin-bottom: 20px;
+}
+.display input{
+    width: 270px;
+    height: 50px;
+    font-size: 30px;  
+    padding-left: 10px;
+    border-color: gray;
+}
+div button{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    font-size: 16px;
+    background-color: white;
+    box-shadow: 1px 1px 3px 1px orange;
+}
+
+div button:hover{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: orange;
+    box-shadow: 1px 1px 3px 1px orange;
+}
+
+.btn-eql{
+    color: white;
+    background-color: orange;
+}
+.btn-eql:hover{
+    color: black;
+    background-color: white;
+}
